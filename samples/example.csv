@@ -1,0 +1,13 @@
+Month,Region,Revenue,Orders
+January,North,12500,82
+February,North,14100,91
+March,North,13200,86
+April,South,15800,104
+May,South,17200,112
+June,West,14900,97
+July,West,18100,120
+August,East,16300,108
+September,East,17600,115
+October,North,19000,126
+November,South,20500,138
+December,West,21900,146
